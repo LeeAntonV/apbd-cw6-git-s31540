@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Rider / IDE files
+.idea/
+
+# Local .NET CLI and package caches created for this project
+.dotnet/
+.nuget/
+
+# User-specific files
+*.user
+*.suo

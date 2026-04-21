@@ -1,0 +1,44 @@
+@Task6_HostAddress = https://localhost:5001
+
+GET {{Task6_HostAddress}}/api/appointments
+Accept: application/json
+
+###
+
+GET {{Task6_HostAddress}}/api/appointments?status=Scheduled&patientLastName=Kowalska
+Accept: application/json
+
+###
+
+GET {{Task6_HostAddress}}/api/appointments/1
+Accept: application/json
+
+###
+
+POST {{Task6_HostAddress}}/api/appointments
+Content-Type: application/json
+
+{
+  "idPatient": 1,
+  "idDoctor": 2,
+  "appointmentDate": "2026-05-20T10:30:00",
+  "reason": "Control visit"
+}
+
+###
+
+PUT {{Task6_HostAddress}}/api/appointments/1
+Content-Type: application/json
+
+{
+  "idPatient": 1,
+  "idDoctor": 1,
+  "appointmentDate": "2026-05-22T12:00:00",
+  "status": "Scheduled",
+  "reason": "Rescheduled cardiology consultation",
+  "internalNotes": "Patient asked for a later hour."
+}
+
+###
+
+DELETE {{Task6_HostAddress}}/api/appointments/1
